@@ -69,3 +69,7 @@ GitHub: [@Kyomuhendo-Isihaka](https://github.com/Kyomuhendo-Isihaka)
 ---
 
 > Building software that solves real problems.
+
+## Portfolio accessibility checks
+
+Verify keyboard navigation, visible focus, readable contrast and reduced-motion behavior. Check that scroll-linked effects do not prevent access to project descriptions or contact links on mobile devices.
